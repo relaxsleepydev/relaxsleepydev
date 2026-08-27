@@ -1,5 +1,5 @@
 
-<h3 align="center">NATIVE ANDROID DEV</h3>
+<h3 align="center">MOBILE FULL-STACK DEV</h3>
 
 <h3 align="left"></h3>
 <p align="left">
