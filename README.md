@@ -3,7 +3,6 @@
 
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=relaxsleepydev&label=Profile%20views&color=0e75b6&style=plastic" alt="relaxsleepydev" /> </p>
 
-- Currently learning **Backend Development**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
